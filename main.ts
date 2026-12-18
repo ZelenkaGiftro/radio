@@ -86,30 +86,4 @@ input.onGesture(Gesture.FreeFall, function () {
         # . . . #
         `)
 })
-input.onGesture(Gesture.Shake, function () {
-    music.setVolume(30)
-    music.play(music.stringPlayable("C5 B F C5 B F C5 B ", 120), music.PlaybackMode.UntilDone)
-    basic.showLeds(`
-        . # # # .
-        . # . . .
-        . # # # .
-        . . . # .
-        . # # # .
-        `)
-    basic.showLeds(`
-        . # # # .
-        # . . . #
-        # . . . #
-        # . . . #
-        . # # # .
-        `)
-    basic.showLeds(`
-        . # # # .
-        . # . . .
-        . # # # .
-        . . . # .
-        . # # # .
-        `)
-    radio.sendString("SOS")
-})
 radio.setGroup(1)
