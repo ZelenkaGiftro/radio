@@ -58,16 +58,22 @@
         # # # # # 
         . . . # . 
         . . # . .
-        `</field></block></statement></block><block type="device_gesture_event" id="Nw-O0iownRc$MYXl!5VH" disabled-reasons="pxt_automatic_disabled" x="2" y="3275"><field name="NAME">Gesture.TiltLeft</field><statement name="HANDLER"><block type="device_show_leds" id="mVKZkVF0R~$*7W|7DsCN" disabled-reasons="pxt_automatic_disabled"><field name="LEDS">`
+        `</field></block></statement></block><block type="device_pin_event" id="30qo8,ZQP7VzN@|vzP)2" x="10" y="3071"><field name="name">TouchPin.P0</field><statement name="HANDLER"><block type="device_show_leds" id="7_59hR}/*NfZ^L.QQL1V"><field name="LEDS">`
+        . # # # . 
+        # . . . # 
+        # . . . # 
+        # . . . # 
+        . # # # .
+        `</field><next><block type="radio_datagram_send_string" id="IqUd+gt{X)TT1,O{b%@8"><value name="msg"><shadow type="text" id="(YJwkOe0%1AHERIBk:f_"><field name="TEXT">Good morning!</field></shadow></value></block></next></block></statement></block><block type="device_pin_event" id="FwXHghf}TNDY%d|uE{Zf" x="8" y="3440"><field name="name">TouchPin.P1</field><statement name="HANDLER"><block type="device_show_leds" id="O6n8hxajv.B061_GKaQX"><field name="LEDS">`
         . . # . . 
-        . # . . . 
-        # # # # # 
-        . # . . . 
-        . . # . .
-        `</field></block></statement></block><block type="device_gesture_event" id="YJAt=cc;qUi5}]esZrUz" disabled-reasons="pxt_automatic_disabled" x="0" y="3580"><field name="NAME">Gesture.TiltRight</field><statement name="HANDLER"><block type="device_show_leds" id="(*eLj2|x?w@v4boe2MzV" disabled-reasons="pxt_automatic_disabled"><field name="LEDS">`
+        . # # . . 
+        # . # . . 
         . . # . . 
-        . . . # . 
-        # # # # # 
-        . . . # . 
         . . # . .
-        `</field></block></statement></block></xml>
+        `</field><next><block type="radio_datagram_send_string" id="ayCa=V~Jz.T%|BKen)4U"><value name="msg"><shadow type="text" id="p*A==]-G,sw=l`]V_By_"><field name="TEXT">Bye!</field></shadow></value></block></next></block></statement></block><block type="device_pin_event" id="=#%A4}Mj*PfgK?2JhAzt" x="10" y="3741"><field name="name">TouchPin.P2</field><statement name="HANDLER"><block type="device_show_leds" id="nPuFHVYZ:;lzsU6C_=Z%"><field name="LEDS">`
+        . # # # . 
+        # . . # . 
+        . . # . # 
+        . # . . . 
+        # # # # .
+        `</field><next><block type="radio_datagram_send_string" id="{kBA(*]-vfr6|k*rC30#"><value name="msg"><shadow type="text" id="5E{4yKi@FbPKy4]1~W{A"><field name="TEXT">Hello!</field></shadow></value></block></next></block></statement></block></xml>
